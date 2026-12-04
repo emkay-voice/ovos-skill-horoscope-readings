@@ -105,3 +105,6 @@ free and open, no API key required.
 ## Tags
 #horoscope #astrology #zodiac #provider
 
+## License
+
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
