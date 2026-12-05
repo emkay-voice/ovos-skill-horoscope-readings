@@ -8,6 +8,7 @@ import pytest
 @pytest.mark.parametrize("lang,expected_leo", [
     ("en-us", "Leo"), ("da-dk", "Løven"), ("de-de", "Löwe"), ("es-es", "Leo"),
     ("fr-fr", "Lion"), ("it-it", "Leone"), ("nl-nl", "Leeuw"), ("pt-pt", "Leão"),
+    ("sv-se", "Lejonet"), ("nb-no", "Løven"),
 ])
 def test_zodiac_names_per_language(skill, monkeypatch, lang, expected_leo):
     monkeypatch.setattr(type(skill), "lang", lang, raising=False)

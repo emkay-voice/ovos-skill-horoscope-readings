@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-horoscope-readings.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-horoscope-readings",
+  "package_name": "ovos-skill-horoscope-readings",
+  "pip_spec": "ovos-skill-horoscope-readings",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Horoskop (leverantör)",
+  "description": "Läser upp dagens horoskop för stjärntecknen. Leverantör till ovos-common-reading-pipeline-plugin. Inget eget röstgränssnitt.",
+  "examples": [
+    "Läs horoskopet för lejonet",
+    "Läs väduren horoskop"
+  ],
+  "tags": [
+    "entertainment",
+    "horoscope",
+    "astrology",
+    "zodiac",
+    "provider"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-horoscope-readings/main/book-512.png"
+}
