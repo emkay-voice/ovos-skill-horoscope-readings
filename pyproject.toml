@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-horoscope-readings"
-version = "0.2.1"
+version = "0.2.2"
 description = "Reads daily zodiac horoscopes aloud. Provider for ovos-common-reading-pipeline-plugin - no standalone voice interface."
 readme = "README.md"
 license = {text = "Apache-2.0"}
