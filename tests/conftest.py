@@ -34,7 +34,7 @@ def skill(monkeypatch):
     s.index = {sign: sign for sign in ZODIAC_SIGNS}
     s._translator = None
     s._translator_failed = False
-    # matches locale/en-us/collection.voc - most tests don't exercise
+    # matches locale/en-US/collection.voc - most tests don't exercise
     # _load_collection_aliases() itself, they just need this
     # pre-populated the way initialize() would leave it
     s._collection_aliases = ["horoscope", "my horoscope", "daily horoscope", "star sign", "zodiac", "astrology"]
